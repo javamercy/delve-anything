@@ -1,6 +1,8 @@
 ---
 name: clean-code
 description: Project conventions for clean, senior-level Python in this repo — naming, module and package layout, where functions, constants, prompts and shared models go, when to split files or extract helpers, typing and signatures, LangGraph node design, and comments. Use whenever Python code in src/ or evals/ (and, loosely, scripts/) is written, changed, refactored, or reviewed, or when deciding where new code belongs.
+metadata:
+  internal: true
 ---
 
 # Clean code
