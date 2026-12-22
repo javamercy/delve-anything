@@ -1,0 +1,14 @@
+{
+  "name": "delve-anything",
+  "description": "Agent skill for the delve-anything deep research CLI",
+  "owner": {
+    "name": "Emre Kurşun"
+  },
+  "plugins": [
+    {
+      "name": "delve-anything",
+      "source": "./skills/delve-anything",
+      "description": "Run the delve-anything CLI to produce long, cited research reports from live web sources"
+    }
+  ]
+}
