@@ -1,6 +1,8 @@
 ---
 name: testing
 description: How tests are written, changed, and trusted in this repo. Covers deriving tests from the specs and existing code behavior, what to do when a test fails (the code is wrong until the spec proves otherwise), when a test may be edited, the tests/ architecture (unit, integration, acceptance, doubles, builders), and pytest conventions. Use whenever a test is added, edited, deleted, skipped, or reviewed, whenever a test fails, and whenever a feature or bug fix in src/ or evals/ changes behavior, even if the user does not mention tests.
+metadata:
+  internal: true
 ---
 
 # Testing

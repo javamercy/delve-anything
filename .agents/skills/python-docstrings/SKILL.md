@@ -1,6 +1,8 @@
 ---
 name: python-docstrings
 description: Write and maintain accurate, proportional PEP 257 / Google-style docstrings whenever Python code in this project is added, changed, refactored, or reviewed. Covers ordinary code and model-facing docstrings (LLM tool descriptions, structured-output schemas) where the docstring is effectively part of a prompt. Use for any Python edit, docstring review, or "document this" request.
+metadata:
+  internal: true
 ---
 
 # Python docstrings
