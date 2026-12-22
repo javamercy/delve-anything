@@ -244,6 +244,27 @@ LangGraph Studio reads keys and `DELVE_ANYTHING_*` variables from `.env`, lets y
 - `delve_anything`: the full end-to-end research pipeline
 - `scoping_graph`, `researcher_graph`, `supervisor_graph`, `writer_graph`: standalone stage graphs for focused runs or debugging
 
+### Use from an AI agent
+
+The [`delve-anything` skill](skills/delve-anything/SKILL.md) teaches coding agents when to start a run, how to run it unattended, and how to check and read the report.
+
+**Claude Code, Codex, Cursor, and other agents** (requires Node.js 22.20+):
+
+```bash
+npx skills add javamercy/delve-anything --skill delve-anything -g
+```
+
+**Claude Code plugin:**
+
+```bash
+claude plugin marketplace add javamercy/delve-anything
+claude plugin install delve-anything@delve-anything
+```
+
+**Manual install:** copy [`SKILL.md`](skills/delve-anything/SKILL.md) into a `delve-anything` folder inside your agent's skills folder, such as `~/.claude/skills/delve-anything/` for Claude Code.
+
+The skill helps the agent install the CLI if it is missing. You still need your own [API keys](#2-configure-api-keys).
+
 ### Controlling cost and runtime
 
 A deep research run issues multiple LLM calls and web searches, so latency and cost depend on the question, your chosen models, and your research budget limits. CLI runs print a telemetry summary (status, duration, model calls, token counts, and provider-reported cost) to `stderr`.
